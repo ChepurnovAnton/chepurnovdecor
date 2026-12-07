@@ -19,7 +19,7 @@ const Footer = () => {
           {/* СОЦИАЛЬНЫЕ ИКОНКИ */}
           <div className={styles.socialLinks}>
             <a
-              href="https://www.instagram.com/noise_a/"
+              href="https://www.instagram.com/chepurnov_decor/"
               className={styles.socialIcon}
               aria-label="Instagram"
               target="blank"
