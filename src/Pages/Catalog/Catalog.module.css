@@ -2,6 +2,32 @@
   padding: 0 100px 0 100px;
 }
 
+.scrollTopButton {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 10;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 24px;
+  background-color: #ff6f61;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.scrollTopButton:hover {
+  background-color: #e85d50;
+  transform: translateY(-2px);
+}
+
+.scrollTopButton:focus-visible {
+  outline: 2px solid #1d1d1b;
+  outline-offset: 3px;
+}
+
 /* Планшеты (768px - 1024px) */
 @media (max-width: 1024px) {
   .catalog {
@@ -20,5 +46,10 @@
 @media (max-width: 480px) {
   .catalog {
     padding: 0 16px;
+  }
+
+  .scrollTopButton {
+    right: 16px;
+    bottom: 16px;
   }
 }

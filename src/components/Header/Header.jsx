@@ -151,9 +151,9 @@ const Header = () => {
             <Link to="/portfolio" className={styles.navLink}>
               Портфолио
             </Link>
-            <Link to="/commercial" className={styles.navLink}>
+            {/* <Link to="/commercial" className={styles.navLink}>
               Дизайнерам и прорабам
-            </Link>
+            </Link> */}
             <div className={styles.navLink}>
               <div className={styles.phoneContainer}>
                 <BsTelephone />
@@ -185,13 +185,13 @@ const Header = () => {
               >
                 Портфолио
               </Link>
-              <Link
+              {/* <Link
                 to="/commercial"
                 className={styles.mobileMenuItem}
                 onClick={closeMenu}
               >
                 Дизайнерам и прорабам
-              </Link>
+              </Link> */}
               
               <a
                 href="tel:+79952161807"
@@ -205,7 +205,7 @@ const Header = () => {
             {/* Социальные сети в мобильном меню */}
             <div className={styles.socialLinks}>
               <a
-                href="https://www.instagram.com/noise_a/"
+                href="https://www.instagram.com/chepurnov_decor/"
                 className={styles.socialIcon}
                 aria-label="Instagram"
                 target="blank"

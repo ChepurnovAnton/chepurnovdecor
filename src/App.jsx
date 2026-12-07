@@ -42,7 +42,7 @@ function App() {
               <Route path="/product/:id" element={<ProductDetail />} />
               <Route path="/portfolio" element={<Portfolio />} />
               <Route path="/portfolio/:id" element={<PortfolioGallery />} />
-              <Route path="/commercial" element={<CommercialPage />} />
+              {/* <Route path="/commercial" element={<CommercialPage />} /> */}
             </Routes>
           </div>
           <Footer />
